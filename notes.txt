@@ -1,0 +1,5 @@
+php.ini  me display_errors = on // to show the errors in development mode
+const name = abcd ;
+to check datatype = var_dump($var)
+for conctenation of string . operator is used instead of (+) ; 
+to convert to json format = json_encode(array)
